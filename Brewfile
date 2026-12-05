@@ -1,6 +1,3 @@
-# Taps
-tap "railwaycat/emacsmacport"
-
 # Formulae
 brew "bat"
 brew "cabal-install"
@@ -17,6 +14,7 @@ brew "git-filter-repo"
 brew "gitleaks"
 brew "helm"
 brew "imagemagick"
+brew "imessage-exporter"
 brew "ispell"
 brew "just"
 brew "mas"
@@ -48,6 +46,7 @@ brew "zsh-autosuggestions"
 brew "zsh-completions"
 
 # Casks
+cask "alfred"
 cask "balenaetcher"
 cask "betterdisplay"
 cask "caffeine"
@@ -56,7 +55,6 @@ cask "claude-code@latest"
 cask "claudebar"
 cask "cyberduck"
 cask "discord"
-cask "emacs-mac"
 cask "font-noto-nerd-font"
 cask "font-terminess-ttf-nerd-font"
 cask "ghostty"
@@ -71,7 +69,6 @@ cask "raspberry-pi-imager"
 cask "runelite"
 cask "signal"
 cask "tailscale-app"
-cask "ungoogled-chromium"
 
 # Mac App Store
 mas "Parcel", id: 375589283
